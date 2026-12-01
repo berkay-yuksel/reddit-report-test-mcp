@@ -23,7 +23,7 @@ claude.ai'nin web, masaüstü ve mobil sürümlerinde çalışır. **Free plan d
 2. **Özel connector ekle** (Add custom connector) butonuna bas.
 3. Bilgileri gir:
    - **Ad:** `reddit-rapor`
-   - **URL:** `<CONNECTOR_ADRESİ>`
+   - **URL:** `https://reddit-rapor.onrender.com/mcp/raporx0x6x5x3`
 4. **Ekle**'ye bas.
 
 Bağlandığını kontrol etmek için bir sohbette mesaj kutusunun altındaki araçlar menüsüne bak. `reddit-rapor` orada açık görünmeli.
