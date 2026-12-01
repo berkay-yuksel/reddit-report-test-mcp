@@ -1,0 +1,13 @@
+services:
+  - type: web
+    name: reddit-rapor
+    runtime: python
+    plan: free
+    rootDir: plugins/reddit-rapor/server
+    buildCommand: pip install -r requirements.txt
+    startCommand: python reddit_mcp.py --http
+    envVars:
+      - key: PYTHON_VERSION
+        value: "3.12.7"
+      - key: MCP_YOLU
+        sync: false

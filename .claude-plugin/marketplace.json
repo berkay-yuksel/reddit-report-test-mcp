@@ -1,0 +1,12 @@
+{
+  "name": "reddit-rapor-pazari",
+  "description": "Subreddit'lerden saglik odakli topluluk raporu ureten eklenti",
+  "owner": { "name": "reddit-rapor" },
+  "plugins": [
+    {
+      "name": "reddit-rapor",
+      "source": "./plugins/reddit-rapor",
+      "description": "Bir subreddit'in en iyi gonderilerini yorumlariyla ceker, Haiku ile okutup notlar, notlardan Turkce rapor yazar."
+    }
+  ]
+}

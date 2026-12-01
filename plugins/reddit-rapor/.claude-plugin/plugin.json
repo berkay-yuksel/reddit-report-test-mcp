@@ -1,0 +1,5 @@
+{
+  "name": "reddit-rapor",
+  "version": "1.0.0",
+  "description": "Bir subreddit'in en iyi gonderilerini yorumlariyla ceker, Haiku ile okutup notlar, notlardan saglik odakli Turkce rapor yazar. Kullanim: /reddit-rapor:rapor <subreddit>"
+}
